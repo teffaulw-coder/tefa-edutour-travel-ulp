@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tefa Edutour & Travel ULP</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f6f8;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(to right,#0066cc,#0099ff);
+    color:white;
+    padding:40px 20px;
+    text-align:center;
+}
+
+/* NAVBAR */
+nav{
+    background:#004c99;
+    padding:10px;
+    text-align:center;
+}
+nav a{
+    color:white;
+    margin:0 12px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* SECTION */
+section{
+    background:white;
+    margin:20px;
+    padding:30px;
+    border-radius:8px;
+}
+
+/* LAYANAN */
+.services{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+.card{
+    background:#f0f8ff;
+    padding:20px;
+    border-radius:8px;
+    flex:1;
+    min-width:250px;
+    text-decoration:none;
+    color:#333;
+    transition:.3s;
+}
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 6px 15px rgba(0,0,0,.15);
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    background:#0066cc;
+    color:white;
+    padding:10px 20px;
+    border-radius:5px;
+    text-decoration:none;
+    margin-top:10px;
+}
+
+/* FOOTER */
+footer{
+    background:#004c99;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE HP */
+@media (max-width:768px){
+    nav a{
+        display:block;
+        margin:8px 0;
+    }
+    section{
+        margin:15px;
+        padding:20px;
+    }
+    .services{
+        flex-direction:column;
+    }
+    header{
+        padding:30px 15px;
+    }
+    header h1{
+        font-size:22px;
+    }
+    header p{
+        font-size:14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Tefa Edutour & Travel ULP</h1>
+    <p>Solusi Edukasi, Wisata, dan Transportasi Terpercaya</p>
+</header>
+
+<nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#paket">Paket</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<section id="tentang">
+    <h2>Tentang Kami</h2>
+    <p>
+        <b>Tefa Edutour & Travel ULP</b> adalah unit layanan Teaching Factory
+        yang bergerak di bidang edukasi wisata, MICE, dan jasa travel.
+    </p>
+</section>
+
+<section id="layanan">
+    <h2>Layanan Kami</h2>
+    <p>Solusi Lengkap untuk Perjalanan Anda</p>
+
+    <div class="services">
+        <a href="edutour.html" class="card">
+            <h3>Edu Tour & Study Tour</h3>
+            <p>Wisata edukasi & kunjungan industri.</p>
+        </a>
+
+        <a href="transportasi.html" class="card">
+            <h3>Sewa Travel & Transportasi</h3>
+            <p>Sewa Hiace & kendaraan operasional.</p>
+        </a>
+
+        <a href="mice.html" class="card">
+            <h3>MICE</h3>
+            <p>Meeting, Incentive, Conference & Exhibition.</p>
+        </a>
+    </div>
+</section>
+
+<section id="paket">
+    <h2>Paket Wisata</h2>
+    <ul>
+        <li>Paket Study Tour Sekolah</li>
+        <li>Paket Wisata Edukasi</li>
+        <li>Paket Wisata Keluarga & Instansi</li>
+        <li>Paket Custom</li>
+    </ul>
+    <a href="#kontak" class="btn">Pesan Sekarang</a>
+</section>
+
+<section id="kontak">
+    <h2>Kontak Kami</h2>
+    <p>
+        📍 
+        <a href="https://www.google.com/maps/search/?api=1&query=SMKN+2+Simpang+Haru+Padang"
+           target="_blank"
+           style="text-decoration:none;color:#0066cc;font-weight:bold;">
+           SMKN 2, Simpang Haru, Kec. Padang Tim., Kota Padang, Sumatera Barat 25121
+        </a>
+        <br>
+        📞 08xxxxxxxxxx<br>
+        📧 tefaedutour@email.com
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Tefa Edutour & Travel ULP | Teaching Factory</p>
+</footer>
+
+</body>
+</html>
